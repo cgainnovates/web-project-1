@@ -16,6 +16,7 @@ body {
   background-repeat: no-repeat;
   background-size: cover;
   min-height: 100vh;
+  font-family: Arial;
   transition: background 0.3s ease;
   display: flex;
   justify-content: center;
@@ -28,7 +29,7 @@ section{
   border-radius: 1em;
   margin:1em auto;
   padding: 1em 2em;
-  box-shadow: 2px 2px 20px rgba(0, 0, 0, 0.5);
+  box-shadow: 2px 2px 20px rgba(0, 0, 0, 0.4);
 }
 label{
   font-size: 1.5em;
