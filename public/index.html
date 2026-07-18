@@ -5,11 +5,42 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="X-UA-Compatible" content="ie=edge">
   <title>A simple form</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <main>
     <section>
-      <form action="submit.html"></form>
+      <form action="/submit" method="post">
+        <div>
+          <label for="firstname">First Name: </label>
+          <br>
+          <input type="text" name="firstname" id="firstname" placeholder="Enter your first name">
+        </div>
+        <br>
+        
+        <div>
+          <label for="phonenumber">Phone Number:</label>
+          <br>
+          <input type="number" name="phonenumber" id="phonenumber" placeholder="Enter your Mobile number">
+        </div>
+        <br>
+        
+        <div>
+          <label for="password">Password: </label>
+          <br>
+          <input type="password" name="password" id="password" placeholder="Enter your password">
+        </div>
+        <br>
+        
+        <div>
+          <label for="email">Email: </label>
+          <br>
+          <input type="email" name="email" id="email" placeholder="Enter your email">
+        </div>
+        <div>
+          <button type="submit">Register</button>
+        </div>
+      </form>
     </section
   </main>
 </body>
